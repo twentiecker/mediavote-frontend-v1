@@ -1,0 +1,58 @@
+const dataEvents = [
+  {
+    id: "event1",
+    imageUrl: "/logo.png",
+    status: "ongoing",
+    title: "Favorite Wedding MC",
+    subtitle: "MC Karawang Bersatu Awards 2026",
+    amount: "0",
+    author: "MC Karawang Bersatu",
+  },
+  {
+    id: "event2",
+    imageUrl: "/logo.png",
+    status: "completed",
+    title: "Semifinalis Mojang Terfavorit",
+    subtitle: "Pasanggiri Mojang Jajaka Kota Bogor 2025",
+    amount: "13186",
+    author: "Paguyuban Mojang Jajaka Kota Bogor",
+  },
+  {
+    id: "event3",
+    imageUrl: "/logo.png",
+    status: "completed",
+    title: "VOTE MOJANG",
+    subtitle: "Pemilihan Mojang Jajaka Cianjur 2025",
+    amount: "3094",
+    author: "Paguyuban Mojang Jajaka Cianjur",
+  },
+  {
+    id: "event4",
+    imageUrl: "/logo.png",
+    status: "completed",
+    title: "Tingkat SD",
+    subtitle: "LKBB Merah Putih Bogor Open",
+    amount: "5209",
+    author: "Purna Paskibraka Indonesia - Kota Bogor",
+  },
+  {
+    id: "event5",
+    imageUrl: "/logo.png",
+    status: "completed",
+    title: "Viewer's Choice",
+    subtitle: "Karaoke World Championship 2025",
+    amount: "3300",
+    author: "KWC Indonesia",
+  },
+  {
+    id: "event6",
+    imageUrl: "/logo.png",
+    status: "completed",
+    title: "Marching Field Parade",
+    subtitle: "The 2025 WAMSB World Championship",
+    amount: "4584",
+    author: "TIEVEL UNITY INDONESIA FOUNDATION",
+  },
+];
+
+export { dataEvents };
